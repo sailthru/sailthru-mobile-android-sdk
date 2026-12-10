@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>Companion</title>
+    <link href="../../../../images/logo-icon.svg" rel="icon" type="image/svg">
+        <script>var pathToRoot = "../../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../../styles/style.css" rel="Stylesheet">
+<link href="../../../../styles/main.css" rel="Stylesheet">
+<link href="../../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../../ui-kit/ui-kit.min.js" defer="defer"></script>
+</head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+            <a class="library-name--link" href="../../../../index.html" tabindex="1">
+                    SailthruMobile Android SDK
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle"
+                type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+29.0.0        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true"
+                        data-filter=":sdk/release">Android</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox"
+                        data-role="dropdown-toggle"
+                        aria-controls="platform-tags-listbox"
+                        aria-haspopup="listbox"
+                        aria-expanded="false"
+                        aria-label="Toggle source sets"
+                ></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":sdk/release"
+                                       data-filter=":sdk/release"/>
+                                <span class="checkbox--icon"></span>
+                                Android
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button"
+                    type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config='{"defaultSize": 280, "minSize": 200, "maxSize": 400}'>
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list"
+                    data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    SailthruMobile Android SDK
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="SailthruMobile Android SDK::com.sailthru.mobile.sdk/NotificationCategory.Companion///PointingToDeclaration//-1533346616">
+  <div class="breadcrumbs"><a href="../../../../index.html">SailthruMobile Android SDK</a><span class="delimiter">/</span><a href="../../index.html">com.sailthru.mobile.sdk</a><span class="delimiter">/</span><a href="../index.html">NotificationCategory</a><span class="delimiter">/</span><span class="current">Companion</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Companion</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">object </span><a href="index.html">Companion</a></div></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="183051545%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_ACCEPT" id="183051545%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-a-c-c-e-p-t.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>ACCEPT</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="183051545%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-a-c-c-e-p-t.html">NOTIFICATION_ACTION_TITLE_ACCEPT</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1248572280%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_ADD" id="1248572280%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-a-d-d.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>ADD</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1248572280%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-a-d-d.html">NOTIFICATION_ACTION_TITLE_ADD</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="470280538%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_CONTINUE" id="470280538%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-c-o-n-t-i-n-u-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>CONTINUE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="470280538%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-c-o-n-t-i-n-u-e.html">NOTIFICATION_ACTION_TITLE_CONTINUE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1350413507%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_DECLINE" id="1350413507%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-d-e-c-l-i-n-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>DECLINE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1350413507%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-d-e-c-l-i-n-e.html">NOTIFICATION_ACTION_TITLE_DECLINE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2074986351%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_LEARN_MORE" id="-2074986351%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-l-e-a-r-n_-m-o-r-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>LEARN_</span><wbr></wbr><span>MORE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2074986351%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-l-e-a-r-n_-m-o-r-e.html">NOTIFICATION_ACTION_TITLE_LEARN_MORE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1979829825%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_NEXT_STEP" id="1979829825%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-n-e-x-t_-s-t-e-p.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>NEXT_</span><wbr></wbr><span>STEP</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1979829825%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-n-e-x-t_-s-t-e-p.html">NOTIFICATION_ACTION_TITLE_NEXT_STEP</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1114298240%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_NO" id="-1114298240%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-n-o.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>NO</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1114298240%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-n-o.html">NOTIFICATION_ACTION_TITLE_NO</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="807535354%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_SHARE" id="807535354%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-s-h-a-r-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>SHARE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="807535354%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-s-h-a-r-e.html">NOTIFICATION_ACTION_TITLE_SHARE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1465443628%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_SHOP_NOW" id="-1465443628%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-s-h-o-p_-n-o-w.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>SHOP_</span><wbr></wbr><span>NOW</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1465443628%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-s-h-o-p_-n-o-w.html">NOTIFICATION_ACTION_TITLE_SHOP_NOW</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1721130479%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_SUBSCRIBE" id="1721130479%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-s-u-b-s-c-r-i-b-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>SUBSCRIBE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1721130479%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-s-u-b-s-c-r-i-b-e.html">NOTIFICATION_ACTION_TITLE_SUBSCRIBE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2106900252%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_VIEW" id="2106900252%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-v-i-e-w.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>VIEW</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2106900252%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-v-i-e-w.html">NOTIFICATION_ACTION_TITLE_VIEW</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1695220726%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_WATCH" id="-1695220726%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-w-a-t-c-h.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>WATCH</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1695220726%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-w-a-t-c-h.html">NOTIFICATION_ACTION_TITLE_WATCH</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="856773618%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_ACTION_TITLE_YES" id="856773618%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-y-e-s.html"><span>NOTIFICATION_</span><wbr></wbr><span>ACTION_</span><wbr></wbr><span>TITLE_</span><wbr></wbr><span>YES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="856773618%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-a-c-t-i-o-n_-t-i-t-l-e_-y-e-s.html">NOTIFICATION_ACTION_TITLE_YES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Default SDK notification category action titles <a href="../../../com.sailthru.mobile.sdk.interfaces/-notification-action-tapped-listener/on-notification-action-tapped.html">NotificationActionTappedListener.onNotificationActionTapped</a></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-109000591%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_ACCEPT_DECLINE" id="-109000591%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-a-c-c-e-p-t_-d-e-c-l-i-n-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>ACCEPT_</span><wbr></wbr><span>DECLINE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-109000591%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-a-c-c-e-p-t_-d-e-c-l-i-n-e.html">NOTIFICATION_CATEGORY_ACCEPT_DECLINE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-896755255%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_ADD" id="-896755255%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-a-d-d.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>ADD</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-896755255%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-a-d-d.html">NOTIFICATION_CATEGORY_ADD</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1262531159%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_CONTINUE" id="-1262531159%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-c-o-n-t-i-n-u-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>CONTINUE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1262531159%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-c-o-n-t-i-n-u-e.html">NOTIFICATION_CATEGORY_CONTINUE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-859716320%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_LEARN_MORE" id="-859716320%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-l-e-a-r-n_-m-o-r-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>LEARN_</span><wbr></wbr><span>MORE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-859716320%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-l-e-a-r-n_-m-o-r-e.html">NOTIFICATION_CATEGORY_LEARN_MORE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-197725230%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_NEXT_STEP" id="-197725230%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-n-e-x-t_-s-t-e-p.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>NEXT_</span><wbr></wbr><span>STEP</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-197725230%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-n-e-x-t_-s-t-e-p.html">NOTIFICATION_CATEGORY_NEXT_STEP</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="732076299%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_SHARE" id="732076299%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-s-h-a-r-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>SHARE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="732076299%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-s-h-a-r-e.html">NOTIFICATION_CATEGORY_SHARE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1096711971%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_SHOP_NOW" id="1096711971%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-s-h-o-p_-n-o-w.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>SHOP_</span><wbr></wbr><span>NOW</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1096711971%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-s-h-o-p_-n-o-w.html">NOTIFICATION_CATEGORY_SHOP_NOW</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-456424576%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_SUBSCRIBE" id="-456424576%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-s-u-b-s-c-r-i-b-e.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>SUBSCRIBE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-456424576%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-s-u-b-s-c-r-i-b-e.html">NOTIFICATION_CATEGORY_SUBSCRIBE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="26256107%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_VIEW" id="26256107%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-v-i-e-w.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>VIEW</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="26256107%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-v-i-e-w.html">NOTIFICATION_CATEGORY_VIEW</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1770679781%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_WATCH" id="-1770679781%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-w-a-t-c-h.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>WATCH</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1770679781%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-w-a-t-c-h.html">NOTIFICATION_CATEGORY_WATCH</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="83866903%2FProperties%2F-1533346616" anchor-label="NOTIFICATION_CATEGORY_YES_NO" id="83866903%2FProperties%2F-1533346616" data-filterable-set=":sdk/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":sdk/release" data-filterable-set=":sdk/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-y-e-s_-n-o.html"><span>NOTIFICATION_</span><wbr></wbr><span>CATEGORY_</span><wbr></wbr><span>YES_</span><wbr></wbr><span>NO</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="83866903%2FProperties%2F-1533346616"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk/release"><div class="symbol monospace"><span class="token keyword">const </span><span class="token keyword">val </span><a href="-n-o-t-i-f-i-c-a-t-i-o-n_-c-a-t-e-g-o-r-y_-y-e-s_-n-o.html">NOTIFICATION_CATEGORY_YES_NO</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Default SDK notification categories <a href="../../../com.sailthru.mobile.sdk.interfaces/-notification-action-tapped-listener/on-notification-action-tapped.html">NotificationActionTappedListener.onNotificationActionTapped</a> These are reserved category names and should not be used to add categories to the <a href="../../-notification-config/index.html">NotificationConfig</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

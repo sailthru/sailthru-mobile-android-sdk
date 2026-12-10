@@ -1,0 +1,15 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:com.sailthru.mobile.sdk/MessageStream.MessageDeletedHandler///PointingToDeclaration/com/sailthru/mobile/sdk/MessageStream.MessageDeletedHandler.html
+$dokka.location:com.sailthru.mobile.sdk/MessageStream.MessageStreamHandler///PointingToDeclaration/com/sailthru/mobile/sdk/MessageStream.MessageStreamHandler.html
+$dokka.location:com.sailthru.mobile.sdk/MessageStream.MessagesHandler///PointingToDeclaration/com/sailthru/mobile/sdk/MessageStream.MessagesHandler.html
+$dokka.location:com.sailthru.mobile.sdk/MessageStream.MessagesReadHandler///PointingToDeclaration/com/sailthru/mobile/sdk/MessageStream.MessagesReadHandler.html
+$dokka.location:com.sailthru.mobile.sdk/MessageStream.OnInAppNotificationDisplayListener///PointingToDeclaration/com/sailthru/mobile/sdk/MessageStream.OnInAppNotificationDisplayListener.html
+$dokka.location:com.sailthru.mobile.sdk/MessageStream.OnInAppPresentationListener///PointingToDeclaration/com/sailthru/mobile/sdk/MessageStream.OnInAppPresentationListener.html
+$dokka.location:com.sailthru.mobile.sdk/MobileSdk.Handler///PointingToDeclaration/com/sailthru/mobile/sdk/MobileSdk.Handler.html
+$dokka.location:com.sailthru.mobile.sdk/Sailthru.AttributesHandler///PointingToDeclaration/com/sailthru/mobile/sdk/Sailthru.AttributesHandler.html
+$dokka.location:com.sailthru.mobile.sdk/Sailthru.TrackHandler///PointingToDeclaration/com/sailthru/mobile/sdk/Sailthru.TrackHandler.html
+com.sailthru.mobile.sdk
+com.sailthru.mobile.sdk.enums
+com.sailthru.mobile.sdk.interfaces
+com.sailthru.mobile.sdk.model
