@@ -1,14 +1,14 @@
-Marigold SDK for Android
+Sailthru Mobile SDK for Android
 ==========================
 
 Overview
 -------
 
-The Marigold SDK for Android is a drop in library that allows the Marigold mobile platform to integrate with your Android apps.
+The Sailthru Mobile SDK for Android is a drop in library that allows the Sailthru mobile platform to integrate with your Android apps.
 
 The integration process usually only takes a few minutes.
 
-This project contains the Marigold library, as well as an example project that you can use to quickly see some of the features of the SDK.
+This project contains the Sailthru Mobile library, as well as an example project that you can use to quickly see some of the features of the SDK.
 
 Integration
 ------
@@ -21,7 +21,7 @@ KDoc for the latest version of the SDK can be found [here](http://sailthru.githu
 Android Studio
 -------
 
-If you are using the Marigold SDK in your Android Studio Project, the SDK can be simply imported with Gradle
+If you are using the Sailthru Mobile SDK in your Android Studio Project, the SDK can be simply imported with Gradle
 
 Gradle example:
 ```Gradle
@@ -33,7 +33,7 @@ repositories {
 
 dependencies {
     ...
-    implementation 'com.marigold.sdk:marigold:20.+'
+    implementation 'com.sailthru.mobile.sdk:sailthru-mobile:29.+'
 }
 ```
 
@@ -46,6 +46,6 @@ repositories {
 }
 
 dependencies {
-    implementation("com.marigold.sdk:marigold:20.+")
+    implementation("com.sailthru.mobile.sdk:sailthru-mobile:29.+")
 }
 ```
